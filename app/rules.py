@@ -18,7 +18,7 @@ def is_overdue(due_date, today):
     """A book is overdue the day AFTER its due date. due_date is ISO text or None."""
     if due_date is None:
         return False
-    return today >= date.fromisoformat(due_date)
+    return today > date.fromisoformat(due_date)
 
 
 def days_overdue(due_date, today):
