@@ -22,7 +22,7 @@ library are checked out, who has them, and what is overdue.
 - A book is overdue the day after its due date.
 - Late fee: $0.25 per day, capped at $5.00 per book.
 
-## Instalation
+## Installation
 
 You need Python 3.9 or newer.
 
